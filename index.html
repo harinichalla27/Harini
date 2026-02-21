@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StyleSense AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>👗 StyleSense AI</h1>
+<p>AI Powered Fashion Recommendation System</p>
+
+<div class="box">
+
+    <label>Gender</label>
+    <select id="gender">
+        <option>Male</option>
+        <option>Female</option>
+    </select>
+
+    <label>Style</label>
+    <input id="style" placeholder="Casual, Formal, Party">
+
+    <label>Occasion</label>
+    <input id="occasion" placeholder="College, Wedding">
+
+    <label>Preferred Color</label>
+    <input id="color" placeholder="Black, Blue">
+
+    <button onclick="getStyle()">Generate Outfit</button>
+
+</div>
+
+<h2>✨ AI Recommendation</h2>
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+
+</body>
+</html>
